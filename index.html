@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Maha Hesham | Portfolio</title>
+<style>
+:root{--bg:#f7f8fa;--card:#fff;--text:#1d2530;--muted:#5b6675;--accent:#2f6fed;--line:#e3e7ee;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#12161c;--card:#1a2029;--text:#e8ecf2;--muted:#9aa5b5;--accent:#6c9bff;--line:#2a323e}}
+:root[data-theme="dark"]{--bg:#12161c;--card:#1a2029;--text:#e8ecf2;--muted:#9aa5b5;--accent:#6c9bff;--line:#2a323e}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font-family:system-ui,-apple-system,"Segoe UI",Arial,sans-serif;line-height:1.6}
+main{max-width:760px;margin:0 auto;padding:24px 16px 48px}
+header{display:flex;gap:20px;align-items:center;margin-bottom:28px;flex-wrap:wrap}
+.avatar{width:96px;height:96px;border-radius:50%;background:var(--accent);color:#fff;display:flex;align-items:center;justify-content:center;font-size:34px;font-weight:700;flex:none}
+h1{margin:0;font-size:28px}
+.sub{color:var(--muted);margin:2px 0 0}
+section{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px;margin-bottom:16px}
+h2{margin:0 0 12px;font-size:18px;color:var(--accent)}
+h3{margin:0 0 4px;font-size:17px}
+p{margin:0 0 10px}
+ul{margin:0;padding-left:20px}
+li{margin-bottom:4px}
+.tags{display:flex;flex-wrap:wrap;gap:8px}
+.tag{border:1px solid var(--line);border-radius:999px;padding:3px 12px;font-size:14px}
+.muted{color:var(--muted)}
+a{color:var(--accent)}
+.ph{background:rgba(255,190,0,.25);border-radius:4px;padding:0 4px}
+</style>
+</head>
+<body>
+<main>
+<header>
+  <div class="avatar" aria-hidden="true">MH</div>
+  <div>
+    <h1>Maha Hesham Abdelgalel</h1>
+    <p class="sub">Computers and Information Technology student, Year 1, Semester 1</p>
+    <p class="sub">Interested in embedded systems and programming</p>
+  </div>
+</header>
+
+<section>
+  <h2>About Me</h2>
+  <p>I am a first-year Computers and Information Technology student at Innovation University. I enjoy building small, practical projects, from electronic circuits with Arduino to simple programs. I am learning by doing and I want to grow my skills in programming and embedded systems.</p>
+</section>
+
+<section>
+  <h2>Education</h2>
+  <h3>Bachelor of Computers and Information Technology</h3>
+  <p class="muted">Innovation University · Year 1, Semester 1 · 2026</p>
+</section>
+
+<section>
+  <h2>Projects</h2>
+
+  <h3>Arduino Fire and Gas Alarm System</h3>
+  <p class="muted">Physics project · Arduino Uno</p>
+  <p><strong>Idea:</strong> Fires and gas leaks start small and grow quickly. I built a simple, low-cost device that detects danger early and alerts people nearby with a screen message and a buzzer.</p>
+  <p><strong>What I built:</strong> I designed and wired a circuit on an Arduino Uno with:</p>
+  <ul>
+    <li>DHT11 sensor for temperature and humidity</li>
+    <li>KY-026 flame sensor (infrared)</li>
+    <li>MQ gas sensor to detect gas leaks</li>
+    <li>16×2 LCD to show readings and status</li>
+    <li>Buzzer for the alarm sound</li>
+  </ul>
+  <p style="margin-top:10px"><strong>How it works:</strong> The Arduino reads the sensors every half second. If the flame sensor sees a flame, or the gas reading passes the safety limit, the LCD shows FIRE or GAS and the buzzer sounds. Otherwise the LCD shows Safe.</p>
+  <p><strong>My role:</strong> I wired all the parts on a breadboard, tested each sensor on its own, and fixed problems until the system worked.</p>
+  <p><strong>Challenges and solutions:</strong></p>
+  <ul>
+    <li>LCD lit up with no characters: adjusted the contrast and connected the backlight pin.</li>
+    <li>Temperature showed nan: fixed the DATA wire connection.</li>
+    <li>Flame sensor gave false alarms: found its signal is inverted and corrected the logic.</li>
+    <li>Not enough current for all sensors: learned the 3.3V pin has limited current, so I moved the gas sensor to 5V.</li>
+  </ul>
+  <p style="margin-top:10px"><strong>Skills:</strong> electronic circuits, reading sensors, breadboarding, Arduino, troubleshooting.</p>
+  <p class="muted">This project was built with the help of AI tools, and I studied the code to understand how it works.</p>
+  <p><a href="https://github.com/mahahesham102-code/Arduino-Fire-Gas-Alarmm">GitHub repository</a></p>
+
+  <hr style="border:0;border-top:1px solid var(--line);margin:20px 0">
+
+  <h3>Simple Calculator</h3>
+  <p class="muted">Introduction to Programming project</p>
+  <p>A program written in C++ that performs basic operations: addition, subtraction, multiplication and division.</p>
+  <p><strong>What I learned:</strong> functions, conditions, loops, and handling user input.</p>
+  <p><a href="https://github.com/mahahesham102-code/Calculator-Cpp">GitHub repository</a></p>
+<hr style="border:0;border-top:1px solid var(--line);margin:20px 0">
+
+  <h3>Digital DNA: From Binary to Internet</h3>
+  <p class="muted">Introduction to Computer project · Team project · HTML website</p>
+  <p>An interactive educational website that explains how computers represent information and how data travels across the internet. It is available in English and Arabic.</p>
+  <p><strong>What it includes:</strong></p>
+  <ul>
+    <li>Text to binary and binary to text converter</li>
+    <li>Interactive pixel editor that shows how images become binary</li>
+    <li>Decimal to binary number converter</li>
+    <li>Step-by-step journey of data through the internet: data, packets, router, destination</li>
+    <li>Quick quiz to test understanding</li>
+  </ul>
+  <p style="margin-top:10px"><strong>What I learned:</strong> how the binary system works, how text, numbers and images are stored as bits, and how the internet moves data in packets.</p>
+  <p><strong>Team:</strong> Maha Hesham, Aya Mohamed, Jana Mohamed. <strong>Supervisor:</strong> Dr. Eng. Ahmed Sayed Salama.</p>
+  <p class="muted">This project was built with the help of AI tools, and I studied the project to be able to explain how it works.</p>
+  <p><a href="https://mahahesham102-code.github.io/Digital-DNA/">Live website</a> · <a href="https://github.com/mahahesham102-code/Digital-DNA">GitHub repository</a></p>
+</section>
+
+<section>
+  <h2>Certificates</h2>
+  <ul>
+    <li><strong>Computer Hardware Basics</strong>, Cisco Networking Academy (offered by Innovation University), completed 05 Dec 2026</li>
+  </ul>
+</section>
+
+<section>
+  <h2>Skills</h2>
+  <div class="tags">
+    <span class="tag">Arduino</span>
+    <span class="tag">Electronic circuits</span>
+    <span class="tag">Sensors</span>
+    <span class="tag">Troubleshooting</span>
+    <span class="tag">C++</span>
+    <span class="tag">Computer fundamentals</span>
+    <span class="tag">Physics</span>
+    <span class="tag">Teamwork</span>
+    <span class="tag">Communication</span>
+    <span class="tag">Organization</span>
+  </div>
+</section>
+
+<section>
+  <h2>Contact</h2>
+  <ul>
+    <li>Email: <a href="mailto:26030032@iu.edu.eg">26030032@iu.edu.eg</a></li>
+    <li>GitHub: <a href="https://github.com/mahahesham102-code">github.com/mahahesham102-code</a></li>
+  </ul>
+</section>
+</main>
+</body>
+</html>
